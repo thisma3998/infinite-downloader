@@ -1,0 +1,53 @@
+[package]
+name = "infinite-downloader"
+version = "1.3.0"
+description = "Download and convert YouTube and Vimeo videos"
+authors = ["Thisma3998"]
+license = "GPL-3.0-or-later"
+repository = "https://github.com/thisma3998/infinite-downloader"
+edition = "2021"
+
+[lib]
+name = "infinite_downloader_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+rusqlite = { version = "0", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tauri = { version = "2", features = [] }
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-updater = { version = "2", default-features = false, features = ["native-tls", "zip"] }
+tauri-plugin-window-state = "2"
+
+# Certificats et chiffrement de Windows : rien à embarquer.
+ureq = { version = "3", default-features = false, features = ["native-tls"] }
+# Mêmes versions que Tauri : dépôt de fichiers dans la fenêtre.
+webview2-com = "0.39"
+windows-core = "0.62"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_JobObjects",
+] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

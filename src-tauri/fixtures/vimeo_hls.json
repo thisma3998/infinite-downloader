@@ -1,0 +1,90 @@
+{
+"id": "playlist",
+"title": "playlist",
+"uploader": null,
+"channel": null,
+"duration": 40,
+"thumbnail": null,
+"live_status": null,
+"upload_date": null,
+"formats": [
+{
+"format_id": "audio-low-Original",
+"ext": "mp4",
+"vcodec": "none",
+"protocol": "m3u8_native",
+"format_note": "Original",
+"has_drm": false
+},
+{
+"format_id": "293",
+"ext": "mp4",
+"vcodec": "avc1.640815",
+"acodec": "none",
+"width": 426,
+"height": 240,
+"fps": 23.976,
+"dynamic_range": "SDR",
+"tbr": 293.0,
+"abr": 0,
+"protocol": "m3u8_native",
+"has_drm": false
+},
+{
+"format_id": "405",
+"ext": "mp4",
+"vcodec": "avc1.64081E",
+"acodec": "none",
+"width": 640,
+"height": 360,
+"fps": 23.976,
+"dynamic_range": "SDR",
+"tbr": 405.0,
+"abr": 0,
+"protocol": "m3u8_native",
+"has_drm": false
+},
+{
+"format_id": "641",
+"ext": "mp4",
+"vcodec": "avc1.64081F",
+"acodec": "none",
+"width": 960,
+"height": 540,
+"fps": 23.976,
+"dynamic_range": "SDR",
+"tbr": 641.0,
+"abr": 0,
+"protocol": "m3u8_native",
+"has_drm": false
+},
+{
+"format_id": "903",
+"ext": "mp4",
+"vcodec": "avc1.640820",
+"acodec": "none",
+"width": 1280,
+"height": 720,
+"fps": 23.976,
+"dynamic_range": "SDR",
+"tbr": 903.0,
+"abr": 0,
+"protocol": "m3u8_native",
+"has_drm": false
+},
+{
+"format_id": "1901",
+"ext": "mp4",
+"vcodec": "avc1.640828",
+"acodec": "none",
+"width": 1920,
+"height": 1080,
+"fps": 23.976,
+"dynamic_range": "SDR",
+"tbr": 1901.0,
+"abr": 0,
+"protocol": "m3u8_native",
+"has_drm": false
+}
+]
+}

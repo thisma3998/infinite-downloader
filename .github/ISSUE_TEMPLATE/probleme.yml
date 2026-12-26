@@ -1,0 +1,22 @@
+name: Problème / Bug
+description: Quelque chose ne marche pas / Something doesn't work
+body:
+  - type: textarea
+    attributes:
+      label: Que s'est-il passé ? / What happened?
+      description: Ce que tu as fait, ce que tu attendais, et le message affiché. / What you did, what you expected, and the message shown.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Lien concerné / Link involved
+      description: Seulement s'il est public. / Only if it is public.
+  - type: input
+    attributes:
+      label: Versions
+      description: Celle de l'app et de yt-dlp, dans les réglages, et celle de Windows. / The app and yt-dlp versions, in Settings, and your Windows version.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Ne joins jamais ton fichier de cookies. / Never attach your cookies file.

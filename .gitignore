@@ -1,0 +1,8 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/engines/
+*.log
+# Installateur le plus récent, copié ici par `npm run release`
+/Infinite Downloader_*_x64-setup.exe
