@@ -217,6 +217,8 @@ export const fr = {
     engines: 'Moteurs', enginesChecking: 'Vérification des moteurs…', enginesFailed: (error: string) => `Vérification impossible : ${error}`, engineMissing: 'Introuvable',
     engineUpdates: 'Mettre à jour yt-dlp automatiquement', engineUpdatesHelp: 'Une fois par jour. Utile quand YouTube modifie son site',
     cookies: 'Cookies',
+    support: 'Soutenir', supportText: "Soutenir l'application et son créateur", donate: 'Faire un don',
+    supportHelp: "Un don aide à continuer les mises à jour. Il est facultatif : l'application reste gratuite et complète",
   },
 };
 

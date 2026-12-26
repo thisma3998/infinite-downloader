@@ -2,6 +2,15 @@
 
 [Français](PATCHNOTES.md). Versions before 1.3.0 are described in French only.
 
+## A helping hand, if you like
+
+**Version 1.3.2** (2026-12-26)
+
+People who want to **support the app** can now make a donation. It's **optional**: nothing is reserved for donors, and the app will never nag you about it.
+
+- “Support” section at the very bottom of Settings, with a PayPal link
+- Donation link in the project presentation and on the GitHub page
+
 ## Verifiable origin
 
 **Version 1.3.1** (2026-12-26)

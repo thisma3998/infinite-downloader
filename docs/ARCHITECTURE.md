@@ -23,6 +23,7 @@ src/                    Interface (TypeScript, sans framework)
   core/followed.ts      Copie des playlists suivies tenues par Rust
   core/downloads.ts     Copie de la file tenue par Rust, vidéos regroupées par playlist
   core/backend.ts       Seul point de contact avec Rust
+  core/project.ts       Adresses du dépôt et du don
   core/app-update.ts    Recherche d'une nouvelle version de l'app
   core/settings.ts      Réglages et thème
   ui/                   Création d'éléments, logo, infini de progression, commandes communes

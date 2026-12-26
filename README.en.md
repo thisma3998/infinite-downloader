@@ -46,6 +46,10 @@ This app is meant for personal use. Only download what you are allowed to copy: 
 
 This project is not affiliated with YouTube, Google or Vimeo.
 
+## Support
+
+The app is free and complete, and always will be. If you find it useful, you can [donate with PayPal](https://www.paypal.me/LastFINITY), to help keep the updates coming or simply to thank its creator. It's entirely optional.
+
 ## Contribute, or take over the project
 
 The code is open so that it can be read, fixed, translated and taken over.

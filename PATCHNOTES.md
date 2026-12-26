@@ -2,6 +2,15 @@
 
 [English](PATCHNOTES.en.md)
 
+## Un coup de pouce, si tu veux
+
+**Version 1.3.2** (2026-12-26)
+
+Ceux qui veulent **soutenir l'application** peuvent maintenant faire un don. C'est **facultatif** : rien n'est réservé aux donateurs, et l'application ne le réclamera jamais.
+
+- Rubrique « Soutenir » tout en bas des réglages, avec un lien vers PayPal
+- Lien de don dans la présentation du projet et sur la page GitHub
+
 ## Origine vérifiable
 
 **Version 1.3.1** (2026-12-26)

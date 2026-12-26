@@ -46,6 +46,10 @@ L'application est faite pour un usage personnel. Ne télécharge que ce que tu a
 
 Ce projet n'est lié ni à YouTube, ni à Google, ni à Vimeo.
 
+## Soutenir
+
+L'application est gratuite et complète, et le restera. Si elle te rend service, tu peux [faire un don avec PayPal](https://www.paypal.me/LastFINITY), pour aider à continuer les mises à jour ou simplement remercier son créateur. C'est entièrement facultatif.
+
 ## Participer, ou reprendre le projet
 
 Le code est ouvert pour être lu, corrigé, traduit et repris.

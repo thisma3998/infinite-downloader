@@ -65,8 +65,9 @@ La licence GPL 3 te permet de continuer l'app de ton côté, à condition que ta
 1. **Créer ta clé** : `npx tauri signer generate -w %USERPROFILE%\.tauri\infinite-downloader.key`. Mettre la moitié publique dans `plugins.updater.pubkey` de `src-tauri/tauri.conf.json`, garder une copie de la clé privée en lieu sûr, et mettre la clé privée dans le secret `TAURI_SIGNING_PRIVATE_KEY` de ton dépôt.
 2. **Changer l'adresse du dépôt** : chercher `thisma3998/infinite-downloader` dans tout le projet. Les deux qui comptent sont `homepage` et `endpoints` dans `src-tauri/tauri.conf.json`.
 3. **Changer l'identifiant** (`identifier`, même fichier) si ta version doit pouvoir vivre à côté de l'originale. S'il se termine toujours par `.infinitedownloader`, les réglages et l'historique de l'ancienne app sont repris au premier lancement (`src-tauri/src/moved.rs`).
-4. Changer le nom et le logo si ta version s'éloigne beaucoup de celle-ci, et laisser les mentions d'auteur existantes.
-5. Publier une première version. Les gens qui ont l'app d'origine devront l'installer une fois à la main : leur app ne fait confiance qu'à la clé d'origine.
+4. **Changer le lien de don**, pour qu'il ne trompe personne : `DONATION` dans `src/core/project.ts`, `src-tauri/capabilities/default.json`, `.github/FUNDING.yml` et les deux README. Un test vérifie qu'ils concordent.
+5. Changer le nom et le logo si ta version s'éloigne beaucoup de celle-ci, et laisser les mentions d'auteur existantes.
+6. Publier une première version. Les gens qui ont l'app d'origine devront l'installer une fois à la main : leur app ne fait confiance qu'à la clé d'origine.
 
 L'entretien courant : quand YouTube change, yt-dlp se corrige tout seul. FFmpeg et Deno se changent dans `scripts/fetch-engines.mjs`, avec leur empreinte et `docs/THIRD-PARTY.md`.
 
@@ -139,7 +140,8 @@ The GPL 3 license lets you continue the app on your own, as long as your version
 1. **Create your key**: `npx tauri signer generate -w %USERPROFILE%\.tauri\infinite-downloader.key`. Put the public half in `plugins.updater.pubkey` in `src-tauri/tauri.conf.json`, keep a safe copy of the private key, and put the private key in your repository secret `TAURI_SIGNING_PRIVATE_KEY`.
 2. **Change the repository address**: search for `thisma3998/infinite-downloader` in the whole project. The two that matter are `homepage` and `endpoints` in `src-tauri/tauri.conf.json`.
 3. **Change the identifier** (`identifier`, same file) if your version must be able to live next to the original. If it still ends with `.infinitedownloader`, the settings and history of the previous app are carried over on first launch (`src-tauri/src/moved.rs`).
-4. Change the name and logo if your version moves far away from this one, and keep the existing author notices.
-5. Publish a first version. People who have the original app will need to install it by hand once: their app only trusts the original key.
+4. **Change the donation link**, so that it misleads no one: `DONATION` in `src/core/project.ts`, `src-tauri/capabilities/default.json`, `.github/FUNDING.yml` and both READMEs. A test checks that they match.
+5. Change the name and logo if your version moves far away from this one, and keep the existing author notices.
+6. Publish a first version. People who have the original app will need to install it by hand once: their app only trusts the original key.
 
 Routine upkeep: when YouTube changes, yt-dlp fixes itself. FFmpeg and Deno are changed in `scripts/fetch-engines.mjs`, with their hash and `docs/THIRD-PARTY.md`.

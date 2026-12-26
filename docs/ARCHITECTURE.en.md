@@ -23,6 +23,7 @@ src/                    Interface (TypeScript, no framework)
   core/followed.ts      Copy of the followed playlists held by Rust
   core/downloads.ts     Copy of the queue held by Rust, videos grouped by playlist
   core/backend.ts       The only contact point with Rust
+  core/project.ts       Repository and donation addresses
   core/app-update.ts    Looks for a new version of the app
   core/settings.ts      Settings and theme
   ui/                   Element creation, logo, progress loop, shared controls

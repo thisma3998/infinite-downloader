@@ -1,4 +1,4 @@
-import { appVersion, converters, engineStatus, pickCookies, pickFolder, updateEngine, type Account, type EngineStatus, type FileName, type Settings, type Theme } from '../core/backend';
+import { appVersion, converters, engineStatus, openDonation, pickCookies, pickFolder, updateEngine, type Account, type EngineStatus, type FileName, type Settings, type Theme } from '../core/backend';
 import { lookForUpdate } from '../core/app-update';
 import { listed, t } from '../core/i18n';
 import { describe } from '../core/presets';
@@ -87,6 +87,10 @@ export function settingsView(): View {
           void loadEngines();
           return t.settings.engineInstalled(version);
         }),
+      ),
+      group(t.settings.support,
+        row(t.settings.supportText, t.settings.supportHelp, h('button', { class: 'pill', type: 'button',
+          onClick: () => void openDonation().catch((error) => { notice.textContent = String(error); }) }, t.settings.donate)),
       ),
     ),
   };

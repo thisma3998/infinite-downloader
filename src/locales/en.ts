@@ -203,5 +203,7 @@ export const en: Messages = {
     engines: 'Engines', enginesChecking: 'Checking the engines…', enginesFailed: (error) => `Couldn't check: ${error}`, engineMissing: 'Not found',
     engineUpdates: 'Update yt-dlp automatically', engineUpdatesHelp: 'Once a day. Useful when YouTube changes its site',
     cookies: 'Cookies',
+    support: 'Support', supportText: 'Support the app and its creator', donate: 'Donate',
+    supportHelp: "A donation helps keep the updates coming. It's optional: the app stays free and complete",
   },
 };

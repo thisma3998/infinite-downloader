@@ -8,6 +8,7 @@ import { open } from '@tauri-apps/plugin-dialog';
 import { openUrl } from '@tauri-apps/plugin-opener';
 import { t, type Language } from './i18n';
 import type { Provider } from './links';
+import { DONATION, REPOSITORY } from './project';
 
 export type Theme = 'system' | 'dark' | 'light';
 export type FileName = 'title' | 'author' | 'date';
@@ -262,7 +263,8 @@ export const checkAppUpdate = () => invoke<{ version: string } | null>('check_ap
 /** Télécharge, installe, puis l'app se rouvre : ne rend la main qu'en cas d'échec. */
 export const installAppUpdate = () => invoke<void>('install_app_update');
 export const onAppUpdateProgress = (run: (percent: number) => void) => listen<number>('app-update-progress', (e) => run(e.payload));
-export const openReleaseNotes = (version: string) => openUrl(`https://github.com/thisma3998/infinite-downloader/releases/tag/v${version}`);
+export const openReleaseNotes = (version: string) => openUrl(`${REPOSITORY}/releases/tag/v${version}`);
+export const openDonation = () => openUrl(DONATION);
 /** Cherche et installe la dernière version de yt-dlp. */
 export const updateEngine = () => invoke<{ version: string; updated: boolean }>('update_engine');
 export const engineStatus = () => invoke<EngineStatus[]>('engine_status');
