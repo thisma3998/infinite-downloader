@@ -2,6 +2,18 @@
 
 [English](PATCHNOTES.en.md)
 
+## Origine vérifiable
+
+**Version 1.3.1** (2026-12-26)
+
+L'installateur est maintenant **fabriqué par GitHub**, directement à partir du code public. Chacun peut **vérifier d'où il vient**. L'application elle-même ne change pas.
+
+- Installateur fabriqué, signé et publié par GitHub, et non plus depuis un PC
+- Preuve d'origine jointe à chaque version, vérifiable en une commande
+- Empreinte SHA-256 et lien VirusTotal sur la page de chaque version
+- Mise à jour refusée si le numéro annoncé n'est pas celui qui a été signé
+- Section « Vérifier l'installateur » dans la présentation du projet
+
 ## Pour tout le monde
 
 **Version 1.3.0** (2026-12-26)

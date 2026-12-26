@@ -33,6 +33,7 @@ Tu n'as pas à me croire sur parole.
 
 - **Antivirus** : [analyse VirusTotal de la version 1.3.0](https://www.virustotal.com/gui/file/f6210a6296ec9e6a3448e07e82dcb876ed9abcccfdd46c29e8d6971ba58779f9), le 26 décembre 2026. 62 antivirus sur 63 ne signalent rien, dont Microsoft, Bitdefender, ESET, Kaspersky et Malwarebytes. Le dernier, Trapmine, donne une note automatique « modérée », sans nommer de menace. C'est fréquent pour une application récente et non signée.
 - **Fichier intact** : GitHub affiche l'empreinte SHA-256 de chaque fichier sur la page de la version. Compare-la avec celle que donne `Get-FileHash` dans PowerShell.
+- **Preuve d'origine** : depuis la 1.3.1, l'installateur est fabriqué par GitHub à partir du code de cette page, jamais sur un PC. Avec l'[outil de GitHub](https://cli.github.com) : `gh attestation verify InfiniteDownloader_1.3.1_x64-setup.exe -R thisma3998/infinite-downloader`.
 - **Code ouvert** : tout ce que fait l'application est lisible ici, et tu peux [fabriquer l'installateur toi-même](CONTRIBUTING.md).
 
 ## Vie privée

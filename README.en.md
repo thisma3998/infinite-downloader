@@ -33,6 +33,7 @@ You don't have to take my word for it.
 
 - **Antivirus**: [VirusTotal report for version 1.3.0](https://www.virustotal.com/gui/file/f6210a6296ec9e6a3448e07e82dcb876ed9abcccfdd46c29e8d6971ba58779f9), 26 December 2026. 62 out of 63 engines report nothing, including Microsoft, Bitdefender, ESET, Kaspersky and Malwarebytes. The remaining one, Trapmine, gives a “moderate” automatic score without naming any threat. This is common for a recent, unsigned app.
 - **Untouched file**: GitHub shows the SHA-256 hash of every file on the release page. Compare it with the one given by `Get-FileHash` in PowerShell.
+- **Proof of origin**: since 1.3.1, the installer is built by GitHub from the code on this page, never on someone's PC. With the [GitHub tool](https://cli.github.com): `gh attestation verify InfiniteDownloader_1.3.1_x64-setup.exe -R thisma3998/infinite-downloader`.
 - **Open code**: everything the app does can be read here, and you can [build the installer yourself](CONTRIBUTING.md#english).
 
 ## Privacy
