@@ -27,6 +27,14 @@ Il faut Windows 10 ou 11 en 64 bits. L'application n'est pas signée par un cert
 
 Ensuite, elle te prévient quand une nouvelle version existe et s'installe en un clic. Tes réglages et ton historique sont conservés.
 
+## Vérifier l'installateur
+
+Tu n'as pas à me croire sur parole.
+
+- **Antivirus** : [analyse VirusTotal de la version 1.3.0](https://www.virustotal.com/gui/file/f6210a6296ec9e6a3448e07e82dcb876ed9abcccfdd46c29e8d6971ba58779f9), le 26 décembre 2026. 62 antivirus sur 63 ne signalent rien, dont Microsoft, Bitdefender, ESET, Kaspersky et Malwarebytes. Le dernier, Trapmine, donne une note automatique « modérée », sans nommer de menace. C'est fréquent pour une application récente et non signée.
+- **Fichier intact** : GitHub affiche l'empreinte SHA-256 de chaque fichier sur la page de la version. Compare-la avec celle que donne `Get-FileHash` dans PowerShell.
+- **Code ouvert** : tout ce que fait l'application est lisible ici, et tu peux [fabriquer l'installateur toi-même](CONTRIBUTING.md).
+
 ## Vie privée
 
 Aucun compte, aucune publicité, aucune statistique. L'application ne contacte que YouTube et Vimeo pour les liens que tu donnes, et GitHub pour chercher les mises à jour d'elle-même et de yt-dlp (désactivable dans les réglages). L'accès aux vidéos de ton compte est éteint par défaut.

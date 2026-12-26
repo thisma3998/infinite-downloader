@@ -27,6 +27,14 @@ You need 64-bit Windows 10 or 11. The app isn't signed with a paid certificate, 
 
 After that, the app tells you when a new version exists and installs it in one click. Your settings and history are kept.
 
+## Check the installer
+
+You don't have to take my word for it.
+
+- **Antivirus**: [VirusTotal report for version 1.3.0](https://www.virustotal.com/gui/file/f6210a6296ec9e6a3448e07e82dcb876ed9abcccfdd46c29e8d6971ba58779f9), 26 December 2026. 62 out of 63 engines report nothing, including Microsoft, Bitdefender, ESET, Kaspersky and Malwarebytes. The remaining one, Trapmine, gives a “moderate” automatic score without naming any threat. This is common for a recent, unsigned app.
+- **Untouched file**: GitHub shows the SHA-256 hash of every file on the release page. Compare it with the one given by `Get-FileHash` in PowerShell.
+- **Open code**: everything the app does can be read here, and you can [build the installer yourself](CONTRIBUTING.md#english).
+
 ## Privacy
 
 No account, no ads, no statistics. The app only contacts YouTube and Vimeo for the links you give it, and GitHub to look for updates of itself and of yt-dlp (you can turn this off in Settings). Access to your account's videos is off by default.

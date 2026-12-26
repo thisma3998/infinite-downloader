@@ -46,20 +46,23 @@ Une version d'essai a ses propres réglages et n'abîme pas les tiens : `npx tau
 
 ## Publier une version
 
-Réservé à qui possède la clé de signature et les droits sur le dépôt.
+Réservé à qui a les droits sur le dépôt. L'installateur est fabriqué par GitHub à partir du code public, jamais sur un PC : chacun peut vérifier d'où il vient.
 
 1. Changer le numéro dans `package.json` et `src-tauri/Cargo.toml`, écrire les deux notes de version.
-2. `npm run release` : tests, installateur signé, et fichiers à publier.
+2. `npm run release`, pour essayer l'installateur sur son PC.
 3. Enregistrer dans git et envoyer (`git push`).
-4. `npm run publish` : crée la publication GitHub. Les apps installées la proposeront à leur prochaine ouverture.
+4. `npm run publish` : pose l'étiquette `v1.2.3`, puis GitHub fabrique, signe et publie (`.github/workflows/release.yml`). Les apps installées proposeront la version à leur prochaine ouverture.
+5. Déposer l'installateur publié sur [VirusTotal](https://www.virustotal.com) et mettre à jour le lien dans les deux README.
 
-La clé privée est lue dans `%USERPROFILE%\.tauri\infinite-downloader.key`, ou à l'emplacement donné par `UPDATE_KEY`. **Elle ne doit jamais entrer dans le dépôt.** Si elle est perdue, les apps installées refuseront toutes les mises à jour suivantes et devront être réinstallées à la main.
+Pour essayer la fabrication sans rien publier : onglet Actions, « Release », « Run workflow ».
+
+**La clé de signature.** Sa moitié privée est dans le secret `TAURI_SIGNING_PRIVATE_KEY` du dépôt (Settings, Secrets and variables, Actions). Seule l'étape de publication la voit, pas celle qui exécute le code des dépendances. **Elle ne doit jamais entrer dans le code**, et il faut en garder une copie en lieu sûr : GitHub ne la rend pas. Si elle est perdue, les apps installées refuseront toutes les mises à jour suivantes et devront être réinstallées à la main.
 
 ## Reprendre le projet
 
 La licence GPL 3 te permet de continuer l'app de ton côté, à condition que ta version reste libre. Dans ta copie :
 
-1. **Créer ta clé** : `npx tauri signer generate -w %USERPROFILE%\.tauri\infinite-downloader.key`. Mettre la moitié publique dans `plugins.updater.pubkey` de `src-tauri/tauri.conf.json`, et garder une copie de la clé privée en lieu sûr.
+1. **Créer ta clé** : `npx tauri signer generate -w %USERPROFILE%\.tauri\infinite-downloader.key`. Mettre la moitié publique dans `plugins.updater.pubkey` de `src-tauri/tauri.conf.json`, garder une copie de la clé privée en lieu sûr, et mettre la clé privée dans le secret `TAURI_SIGNING_PRIVATE_KEY` de ton dépôt.
 2. **Changer l'adresse du dépôt** : chercher `thisma3998/infinite-downloader` dans tout le projet. Les deux qui comptent sont `homepage` et `endpoints` dans `src-tauri/tauri.conf.json`.
 3. **Changer l'identifiant** (`identifier`, même fichier) si ta version doit pouvoir vivre à côté de l'originale. S'il se termine toujours par `.infinitedownloader`, les réglages et l'historique de l'ancienne app sont repris au premier lancement (`src-tauri/src/moved.rs`).
 4. Changer le nom et le logo si ta version s'éloigne beaucoup de celle-ci, et laisser les mentions d'auteur existantes.
@@ -117,20 +120,23 @@ A trial build has its own settings and leaves yours alone: `npx tauri build --de
 
 ## Publish a version
 
-For whoever holds the signing key and has write access to the repository.
+For whoever has write access to the repository. The installer is built by GitHub from the public code, never on someone's PC, so anyone can check where it comes from.
 
 1. Change the number in `package.json` and `src-tauri/Cargo.toml`, write both release notes.
-2. `npm run release`: tests, signed installer, and the files to publish.
+2. `npm run release`, to try the installer on your PC.
 3. Commit and push.
-4. `npm run publish`: creates the GitHub release. Installed apps will offer it the next time they open.
+4. `npm run publish`: creates the `v1.2.3` tag, then GitHub builds, signs and publishes (`.github/workflows/release.yml`). Installed apps will offer the version the next time they open.
+5. Upload the published installer to [VirusTotal](https://www.virustotal.com) and update the link in both READMEs.
 
-The private key is read from `%USERPROFILE%\.tauri\infinite-downloader.key`, or from the path given by `UPDATE_KEY`. **It must never enter the repository.** If it is lost, installed apps will refuse every later update and will have to be reinstalled by hand.
+To try the build without publishing anything: Actions tab, “Release”, “Run workflow”.
+
+**The signing key.** Its private half is in the repository secret `TAURI_SIGNING_PRIVATE_KEY` (Settings, Secrets and variables, Actions). Only the publishing step sees it, not the one that runs the dependencies' code. **It must never enter the code**, and you need to keep a safe copy: GitHub won't give it back. If it is lost, installed apps will refuse every later update and will have to be reinstalled by hand.
 
 ## Take over the project
 
 The GPL 3 license lets you continue the app on your own, as long as your version stays free software. In your copy:
 
-1. **Create your key**: `npx tauri signer generate -w %USERPROFILE%\.tauri\infinite-downloader.key`. Put the public half in `plugins.updater.pubkey` in `src-tauri/tauri.conf.json`, and keep a safe copy of the private key.
+1. **Create your key**: `npx tauri signer generate -w %USERPROFILE%\.tauri\infinite-downloader.key`. Put the public half in `plugins.updater.pubkey` in `src-tauri/tauri.conf.json`, keep a safe copy of the private key, and put the private key in your repository secret `TAURI_SIGNING_PRIVATE_KEY`.
 2. **Change the repository address**: search for `thisma3998/infinite-downloader` in the whole project. The two that matter are `homepage` and `endpoints` in `src-tauri/tauri.conf.json`.
 3. **Change the identifier** (`identifier`, same file) if your version must be able to live next to the original. If it still ends with `.infinitedownloader`, the settings and history of the previous app are carried over on first launch (`src-tauri/src/moved.rs`).
 4. Change the name and logo if your version moves far away from this one, and keep the existing author notices.
