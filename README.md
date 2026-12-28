@@ -31,9 +31,9 @@ Ensuite, elle te prévient quand une nouvelle version existe et s'installe en un
 
 Tu n'as pas à me croire sur parole.
 
-- **Antivirus** : [analyse VirusTotal de la version 1.3.1](https://www.virustotal.com/gui/file/bc25886f0a7ad0a4d4d0b881d54d88a4551a8943008e219a49a1dd402676964d), le 26 décembre 2026. 62 antivirus sur 63 ne signalent rien, dont Microsoft, Bitdefender, ESET, Kaspersky et Malwarebytes. Le dernier, Trapmine, donne une note automatique « modérée », sans nommer de menace. C'est fréquent pour une application récente et non signée.
+- **Antivirus** : [analyse VirusTotal de la version 1.3.2](https://www.virustotal.com/gui/file/8dde0b5e7cffac728e223123f4ad51de8a7526cef7207738518c484714d035d8), le 28 décembre 2026. 63 antivirus sur 64 ne signalent rien, dont Microsoft, Bitdefender, ESET, Kaspersky et Malwarebytes. Le dernier, Trapmine, donne une note automatique « modérée », sans nommer de menace. C'est fréquent pour une application récente et non signée.
 - **Fichier intact** : GitHub affiche l'empreinte SHA-256 de chaque fichier sur la page de la version. Compare-la avec celle que donne `Get-FileHash` dans PowerShell.
-- **Preuve d'origine** : depuis la 1.3.1, l'installateur est fabriqué par GitHub à partir du code de cette page, jamais sur un PC. Avec l'[outil de GitHub](https://cli.github.com) : `gh attestation verify InfiniteDownloader_1.3.1_x64-setup.exe -R thisma3998/infinite-downloader`.
+- **Preuve d'origine** : depuis la 1.3.1, l'installateur est fabriqué par GitHub à partir du code de cette page, jamais sur un PC. Avec l'[outil de GitHub](https://cli.github.com) : `gh attestation verify InfiniteDownloader_1.3.2_x64-setup.exe -R thisma3998/infinite-downloader`.
 - **Code ouvert** : tout ce que fait l'application est lisible ici, et tu peux [fabriquer l'installateur toi-même](CONTRIBUTING.md).
 
 ## Vie privée
